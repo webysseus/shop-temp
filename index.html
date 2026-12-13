@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شاپ | قالب</title>
+    <meta name="description" content="قالب فروشگاه اینترنتی فارسی با پنل مدیریت - آماده برای سفارشی‌سازی" />
+
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/ui.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+    
+    <header class="header">
+      <div class="container header__bar">
+        <button class="header__icon-btn header__menu-toggle" id="mobileMenuOpenBtn" aria-label="باز کردن منو" type="button">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>
+        </button>
+
+        <a href="index.html" class="header__logo">شاپ</a>
+
+        <nav class="header__nav"><a href="index.html" class="header__nav-link header__nav-link--active">خانه</a><a href="shop.html" class="header__nav-link">فروشگاه</a></nav>
+
+        <div class="header__actions">
+          <button class="header__icon-btn" id="searchToggleBtn" aria-label="جستجو" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></button>
+          <button class="header__icon-btn header__cart-btn" id="cartOpenBtn" aria-label="سبد خرید" type="button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg>
+            <span class="header__cart-count" id="headerCartCount" style="display:none">۰</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="header__search-panel" id="searchPanel" hidden="">
+        <form class="container header__search-form" id="searchForm">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="searchInput" placeholder="دنبال چی می‌گردی؟" class="header__search-input" autocomplete="off">
+        </form>
+      </div>
+    </header>
+
+    <div class="mobile-menu-backdrop" id="mobileMenuBackdrop" hidden="">
+      <div class="mobile-menu">
+        <div class="mobile-menu__header">
+          <span class="header__logo">دیبا</span>
+          <button class="header__icon-btn" id="mobileMenuCloseBtn" aria-label="بستن منو" type="button"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg></button>
+        </div>
+        <nav class="mobile-menu__nav"><a href="index.html" class="mobile-menu__link mobile-menu__link--active">خانه</a><a href="shop.html" class="mobile-menu__link">فروشگاه</a></nav>
+      </div>
+    </div>
+  
+
+    <main><section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow hero-reveal" style="--delay: 0ms">مجموعه Uwell</p>
+          <h1 class="hero__title hero-reveal" style="--delay: 90ms">
+            کیفیت ماندگار
+            <br />
+            طراحی بی‌زمان
+          </h1>
+          <p class="hero__lead hero-reveal" style="--delay: 180ms">
+            مجموعه‌ای منتخب از پاد ها و سالت های Uwell، ساخته‌شده برای دوام و طراحی‌شده برای همین امروز.
+          </p>
+          <div class="hero-reveal" style="--delay: 270ms">
+            <a href="shop.html" class="btn btn--primary btn--lg">
+              <span>مشاهده محصولات</span>
+              <span class="btn__icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual hero-reveal" style="--delay: 140ms">
+          <svg viewBox="0 0 400 480" class="hero__visual-pattern" aria-hidden="true">
+            <circle cx="330" cy="70" r="140" fill="currentColor" opacity="0.15" />
+            <circle cx="60" cy="420" r="180" fill="currentColor" opacity="0.1" />
+          </svg>
+          <span class="hero__visual-letter">د</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-bar">
+      <div class="container features-bar__grid">
+        <div class="features-bar__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="7" width="13" height="10" rx="1"/><path d="M14 11h4l3 3v3h-7z"/><circle cx="6" cy="18.5" r="1.6"/><circle cx="17" cy="18.5" r="1.6"/></svg>
+          <div><strong>ارسال سریع</strong><span>تحویل به سراسر کشور</span></div>
+        </div>
+        <div class="features-bar__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><polyline points="8.5 12 11 14.5 15.5 9.5"/></svg>
+          <div><strong>ضمانت اصالت</strong><span>تضمین کیفیت کالا</span></div>
+        </div>
+        <div class="features-bar__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+          <div><strong>پرداخت امن</strong><span>درگاه پرداخت معتبر</span></div>
+        </div>
+        <div class="features-bar__item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2" y="14" width="4" height="6" rx="1.3"/><rect x="18" y="14" width="4" height="6" rx="1.3"/></svg>
+          <div><strong>پشتیبانی</strong><span>پاسخگویی هر روز هفته</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container featured-products">
+      <div class="section-heading">
+        <h2 class="section-heading__title">پیشنهاد ویژه</h2>
+        <p class="section-heading__subtitle">آیتم هایی که این فصل بیشترین توجه را گرفته‌اند</p>
+      </div>
+      <div class="product-grid" id="featuredGrid">
+        <article class="product-card">
+          <div class="product-card__image-wrap">
+            <img class="product-image" src="images/product.svg" alt="سالت bluerazz">
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">سالت bluerazz</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">۱٬۸۵۰٬۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm add-btn" data-price="1850000" style="margin-top: 12px">افزودن به سبد</button>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__image-wrap">
+            <img class="product-image" src="images/product.svg" alt="سالت cherryice">
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">سالت cherry ice</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">۲٬۴۵۰٬۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm add-btn" data-price="2450000" style="margin-top: 12px">افزودن به سبد</button>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__image-wrap">
+            <img class="product-image" src="images/product.svg" alt="پاد gk3">
+          </div>
+          <div class="product-card__info">
+            <h3 class="product-card__name">پاد gk3</h3>
+            <div class="product-card__price-row">
+              <span class="product-card__price">۳٬۴۵۰٬۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn btn--primary btn--sm add-btn" data-price="3450000" style="margin-top: 12px">افزودن به سبد</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    
+    </main>
+
+<footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__column footer__brand">
+          <span class="header__logo">شاپ</span>
+          <p class="footer__tagline">
+            کیفیت ماندگار، طراحی بی‌زمان. مجموعه‌ای منتخب از پوشاک و کالای زندگی، برای کسانی که به جزئیات اهمیت می‌دهند.
+          </p>
+          <div class="footer__social">
+            <a href="#" class="header__icon-btn" aria-label="اینستاگرام"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle></svg></a>
+            <a href="#" class="header__icon-btn" aria-label="تلگرام"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" y1="3" x2="3" y2="12.5"></line><polygon points="21 3 14 21 11 13 3 10.5 21 3"></polygon></svg></a>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">دسترسی سریع</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">خانه</a></li>
+            <li><a href="shop.html">همه محصولات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">دسته‌بندی‌ها</h4>
+          <ul class="footer__links"><li><a href="shop.html?pod-vape">پاد و ویپ</a></li><li><a href="shop.html?coil-cartridge">کویل و کارتریج</a></li><li><a href="shop.html?category=accessories">اکسسوری</a></li><li><a href="shop.html?category=salt-juice">سالت و جویس</a></li><li><a href="shop.html?category=lighter">فندک و زیرسیگاری</a></li></ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">ارتباط با ما</h4>
+          <ul class="footer__links footer__contact">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg><span>تهران، خیابان ولیعصر</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h3l1.5 5-2 2a12 12 0 0 0 5.5 5.5l2-2 5 1.5v3a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z"></path></svg><span dir="ltr">021&nbsp;91234567</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><polyline points="3 7 12 13 21 7"></polyline></svg><span dir="ltr">hello@diba-store.ir</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="container footer__bottom-inner">
+          <span>© 2026 فروشگاه شاپ. تمامی حقوق محفوظ است.</span>
+          <span class="footer__admin-link"><a href="admin/login.html">ورود مدیر</a></span>
+        </div>
+      </div>
+    </footer>
+ 
+    <script src="script.js" defer></script>
+</body>
+</html>
