@@ -17,8 +17,10 @@ function handleAddClick(event){
 
     badge.textContent = cartCount.toLocaleString('fa-IR');
     badge.style.display = '';
+
+    console.log(`Items: ${cartCount} — Total: ${formatPrice(cartTotal)}`);
 }
 
 addButtons.forEach((button) => {
-    button.addEventListener('click', handleAddClick);
-})
+  button.addEventListener('click', handleAddClick);
+});
